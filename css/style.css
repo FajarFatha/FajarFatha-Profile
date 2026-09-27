@@ -1,3 +1,10 @@
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important; /* PENTING: Memotong elemen yang keluar jalur */
+    position: relative;
+}
+
 :root {
     --bg-dark: #0f172a;
     --bg-card: #1e293b;
@@ -71,6 +78,8 @@ body {
     align-items: center;
     position: relative;
     background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.1), transparent 40%);
+    width: 100%; 
+    overflow: hidden;
 }
 
 .hero-img-box {
@@ -318,4 +327,87 @@ footer {
 
 .project-details ul li {
     margin-bottom: 4px;
+}
+
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background-color: var(--bg-card);
+        padding: 20px;
+        margin-top: 15px;
+        border-radius: 10px;
+        border: 1px solid rgba(255,255,255,0.05);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    .navbar-nav .nav-link {
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .navbar-nav .nav-link:hover::after {
+        width: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: auto;
+        padding-top: 130px;
+        padding-bottom: 60px;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero .lead {
+        font-size: 1rem;
+        padding-right: 0 !important;
+    }
+
+    .hero-img-box img {
+        max-width: 70%;
+        margin-bottom: 40px;
+    }
+
+    .btn-custom {
+        width: 100%;
+        margin-bottom: 15px;
+        margin-right: 0 !important;
+    }
+    
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .section-title h2 {
+        font-size: 2rem;
+    }
+    
+    .timeline {
+        margin-left: 0;
+        border-left: 2px solid var(--secondary);
+        padding-left: 0;
+    }
+
+    .timeline-item {
+        padding-left: 20px;
+    }
+
+    .timeline-item::before {
+        left: -9px;
+    }
+    
+    .project-img-wrapper {
+        height: 180px;
+    }
+    
+    .social-icons a {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+        margin: 0 5px;
+    }
 }
